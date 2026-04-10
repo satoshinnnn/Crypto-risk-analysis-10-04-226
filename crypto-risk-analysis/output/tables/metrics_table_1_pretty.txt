@@ -1,0 +1,5 @@
+                 Metric BTC Overall ETH Overall BTC Deep Calm  BTC Calm BTC Turbulent BTC Stress Turbulent ETH Deep Calm   ETH Calm ETH Turbulent ETH Stress Turbulent
+   Mean Absolute Return       2.29%       3.09%         1.57%     2.22%         2.28%                2.91%         2.44%      3.08%         3.12%                3.63%
+Volatility (Annualized)      66.31%      87.24%        42.04%    60.98%        61.57%               84.20%        66.42%     84.72%        83.25%              104.02%
+           Max Drawdown     -81.18%     -93.97%       -75.50%   -75.09%       -72.46%              -75.45%       -87.25%    -83.73%       -85.07%              -82.79%
+   Average Daily Volume   63,830.79  551,671.96     49,587.22 55,552.38     65,766.34            86,735.42    447,948.21 537,182.08    599,013.17           698,191.98
